@@ -1,7 +1,3 @@
-# planta_dao.py
-# Solução dos exercícios de integração com MySQL.
-# Use sempre parâmetros (%s) e feche a conexão no finally.
-
 from mysql.connector import Error
 
 from connection_dao import close_connection, get_connection
